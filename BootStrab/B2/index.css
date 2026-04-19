@@ -1,0 +1,35 @@
+  h1{
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 50px;
+   text-align: center;
+  }
+  label{
+    font-size: 20px;
+    font-weight: 500;
+  }
+  span{
+    color: rgb(161, 41, 41);
+  }
+  body{
+    background: radial-gradient(blue,black);
+    color: white;
+  }
+  span{
+    color: rgb(156, 32, 32);
+    display: none;
+  }
+  .container{
+    background-color: rgba(75, 71, 71, 0.477);
+    border-radius: 5px;
+  }
+  a{
+    text-transform: capitalize;
+    color: white;
+    font-size: 30px;
+  }
+  #brand{
+    font-size: 35px;
+    font-weight: 700;
+    text-transform: uppercase;
+  }

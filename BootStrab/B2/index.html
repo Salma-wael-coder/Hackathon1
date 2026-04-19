@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+     <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark " style="background-color: rgba(35, 35, 96, 0.537);">
+         <a id="brand" class="navbar-brand">Campus</a>
+        <a href="#x" class="navbar-toggler " data-toggle="collapse">
+            <span class="navbar-toggler-icon">
+        </span> 
+        </a>
+        <div id="x" class="collapse navbar-collapse">
+      <ul  class="navbar-nav">
+       <li class="nav-item"><a href="" class="nav-link">Home</a></li>
+       <li class="nav-item"><a href="" class="nav-link">Courses</a></li>
+        <li class="nav-item"><a href="" class="nav-link">Contacts</a></li>
+         <li class="nav-item"><a href="" class="nav-link">About</a></li>
+      </ul>
+        </div>
+     
+    </nav>
+     <h1>Campus courses</h1>
+   <div class="container " style="width: 40%;">
+<div  class="form-group">
+ <label for="UserNmae">UserName</label>
+     <input id="name" placeholder="UserNmae" autofocus required class="form-control" type="text">
+     <span id="nameerror">UserName Is Required</span>
+</div>
+<div class="form-group">
+<label for="Email">Email</label>
+    <input id="email" placeholder="Email" class="form-control" required type="email" >
+    <span id="emailerror">Email Is Required</span>
+</div>
+<div class="form-group">
+<label for="phone">Phone Number</label>
+        <input id="phone" placeholder="Phone" class="form-control" required type="number" >
+        <span id="phoneerror">Phone Number Should Contain 11 Numbers </span>
+</div>
+<div class="form-group">
+     <label>Courses</label> 
+<select class="form-control">
+    
+    <option>Full-stack</option>
+    <option>Web Development</option>
+    <option>game-developer</option>
+    <option>Full-stack</option>
+    <option >mobile-development</option>
+     <option>ui/ux</option>
+</select>
+</div>
+ 
+    <br>
+    <div class="form-group">
+ <input id="Online" type="radio" name="coursetype">
+         Online
+         <input id="Offline" type="radio" name="coursetype" >
+         Offline 
+    </div>
+        
+        
+    <div class="form-group">
+ <div id="btn" class="btn btn-success form-control ">Send</div>
+    </div>
+   </div>
+<a id="page2" href="index2.html"></a>
+<script src="js/jquery-3.7.1.min.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+ <script src="js/all.min.js"></script> 
+ <script src="index.js"></script>
+</body>
+</html>

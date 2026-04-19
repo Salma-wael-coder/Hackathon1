@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=BJ+Cree:wght@400;500;600;700&display=swap');
+body {
+   font-family: "BJ Cree", serif;
+    text-transform: capitalize;
+}
+
+h1, h2, h3 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.text-primary {
+    color:#28688b !important;
+}
+
+.btn-primary {
+    background-color: #28688b;
+    border: none;
+}
+#cart{
+    cursor: pointer;
+}
+
+
+.hero {
+    background: url("food/poster2.jpg") center/cover;
+    height: 650px;
+    width: 80%;
+    margin: auto;
+    border-radius: 15px;
+     
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.search-box {
+    background: rgba(255,255,255,0.2);
+    padding: 12px;
+    border-radius: 50px;
+    backdrop-filter: blur(10px);
+
+    width: 100%;
+    max-width: 500px; /* أهم سطر */
+}
+
+.search-box input {
+    color: white;
+}
+
+.search-box input::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+
+
+.profile-img {
+    width: 40px;
+    height: 40px;
+}
+
+.cta {
+    background-color:#28688b;
+    border-radius: 20px;
+}
+.nav-link{
+  color: white;
+  font-size: 20px;
+}
+.nav-link:hover{
+  color: black;
+  cursor: pointer;
+  text-decoration: underline;
+}
+.navbar-brand{
+  font-size: 40px;
+  color: white;
+}
+.navbar-brand:hover{
+  font-size: 40px;
+  color: white;
+}
+nav{
+    background-color: #28688bda;
+    
+}
+.card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* نفس ارتفاع الصورة بدون ما تبوظ */
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* يخلي الكارد كله نفس الطول */
+.card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* يخلي الأزرار تحت دايماً */
+.card-body .d-flex {
+    margin-top: auto;
+}
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    cursor: pointer;
+}
+
+/* effect بسيط عند الضغط */
+.card:active {
+    transform: scale(0.97);
+   
+}
+
+
+
+
+body {
+  background: #f7f8fc;
+}
+
+/* الكروت */
+.charity-card {
+  border: none;
+  border-radius: 18px;
+  background: white;
+  transition: 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.charity-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+
+/* الكارد المختار */
+.active-charity {
+  border: 2px solid #198754 !important;
+  transform: scale(1.02);
+}
+
+/* tracking box */
+.tracking-box {
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
