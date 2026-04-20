@@ -742,3 +742,76 @@ document.addEventListener("click", function (e) {
     };
   }
 });
+
+
+ // خليه يشتغل بعد ما الصفحة تحمل
+document.addEventListener("DOMContentLoaded", function () {
+
+  document.addEventListener("click", function (e) {
+
+    // 🔥 مهم: نمنع الـ refresh بتاع <a>
+    if (e.target.id === "goLogin" || e.target.id === "goRegister" || e.target.id === "backLogin") {
+      e.preventDefault();
+    }
+
+    // 🔐 Login
+    if (e.target.id === "goLogin") {
+      showLogin();
+    }
+
+    // 🧾 Register
+    if (e.target.id === "goRegister") {
+      showRegister();
+    }
+
+    // 🔙 رجوع للوجين
+    if (e.target.id === "backLogin") {
+      showLogin();
+    }
+
+  });
+
+});
+
+
+// 🔐 صفحة Login
+function showLogin() {
+  document.body.innerHTML = `
+  <div style="height:100vh;display:flex;justify-content:center;align-items:center;background:#28688bda;">
+    <div style="width:350px;background:white;padding:30px;border-radius:15px;text-align:center;">
+      <h2>Login</h2>
+
+      <input id="email" placeholder="Email" style="width:100%;margin:10px 0;padding:10px;">
+      <input id="pass" type="password" placeholder="Password" style="width:100%;margin:10px 0;padding:10px;">
+
+      <button id="loginBtn" style="width:100%;padding:10px;  background-color: #28688bda;color:white;">Login</button>
+
+      <p>Don't have account?
+        <span id="goRegister" style="color:#28688bda;cursor:pointer; ">Register</span>
+      </p>
+    </div>
+  </div>
+  `;
+}
+
+
+// 🧾 صفحة Register
+function showRegister() {
+  document.body.innerHTML = `
+  <div style="height:100vh;display:flex;justify-content:center;align-items:center;background:#28688bda;">
+    <div style="width:350px;background:white;padding:30px;border-radius:15px;text-align:center;">
+      <h2>Register</h2>
+
+      <input placeholder="Name" style="width:100%;margin:10px 0;padding:10px;">
+      <input placeholder="Email" style="width:100%;margin:10px 0;padding:10px;">
+      <input type="password" placeholder="Password" style="width:100%;margin:10px 0;padding:10px;">
+
+      <button style="width:100%;padding:10px; background-color: #28688bda;color:white;">Register</button>
+
+      <p>Already have account?
+        <span id="backLogin" style="color:#28688bda;cursor:pointer;font-size:20px;">Login</span>
+      </p>
+    </div>
+  </div>
+  `;
+}
