@@ -18,12 +18,19 @@ let showpasta = function(){
                 <li class="nav-item"><a class="nav-link">Impact</a></li>
                 <li class="nav-item"><a class="nav-link">Contacts</a></li>
                 <li class="nav-item"><a class="nav-link">About Us</a></li>
+                 
             </ul>
 
-            <button class="btn btn-primary rounded-pill me-3">Impact Stats</button>
+            <button class="btn btn-dark rounded-pill me-3 back">Back To</button>
 
-            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7tSnXLI3Ug-V_QKTbA2V4ZoYl34ZZGx_aCDkiwuEF-jsN6fzfHvb85ittGJ_5FOdW6plMjJ5cxM2--YhoafEr8C33jkv3Sx9JQNMl0YQyK4ThOvZjxAw57a_9ESZWhWJdUwlrwlIX818BTCEIf2vUt-c-k6dvLhZSkbm0p0V6yHo1NGkxvS6aFG1jYBxLipgTDloLzvnPVE-AUMRlpjcPH_mBsOgjS-_Xg091jEkLVsscKgUQDj6SvRV6xrMcrHAri8KSsaP4xR8m"
-                 class="rounded-circle profile-img">
+              <div onclick="showCart()" 
+     class="cart-icon">
+
+  <i class="fa-solid fa-cart-shopping"></i>
+
+  <span id="cartCount">0</span>
+</div>
+           
         </div>
     </div>
 </nav>
@@ -144,7 +151,10 @@ let showpasta = function(){
     // صورة الهيرو
     let heroBox = document.getElementById("heroBox");
     heroBox.style.backgroundImage = "url('restaurants/pasta2poster.jpg')";
-   
+   let back = document.querySelector(".back");
+   back.onclick = function(){
+    window.location.href = "index.html";
+   }
     let row = document.getElementById("row");
 
     for (let i = 0; i < pastainfo.length; i++) {
@@ -165,7 +175,7 @@ let showpasta = function(){
                         <span class="fw-bold text-dark">${pastainfo[i].price}</span>
                     </p>
                        <div class="d-flex gap-2">
-                <button class="btn btn-primary w-100">Add To Cart</button>
+                <button class="btn btn-primary w-100" onclick="addToCart('Pizza', 120)">Add To Cart</button>
                 <button class="btn Donate btn-success">Donate</button>
             </div>
                    
@@ -223,10 +233,15 @@ let showfreka = function(){
                 <li class="nav-item"><a class="nav-link">About Us</a></li>
             </ul>
 
-            <button class="btn btn-primary rounded-pill me-3">Impact Stats</button>
+            <button class="btn btn-dark rounded-pill me-3 back">Back To </button>
+<div onclick="showCart()" 
+     class="cart-icon">
 
-            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7tSnXLI3Ug-V_QKTbA2V4ZoYl34ZZGx_aCDkiwuEF-jsN6fzfHvb85ittGJ_5FOdW6plMjJ5cxM2--YhoafEr8C33jkv3Sx9JQNMl0YQyK4ThOvZjxAw57a_9ESZWhWJdUwlrwlIX818BTCEIf2vUt-c-k6dvLhZSkbm0p0V6yHo1NGkxvS6aFG1jYBxLipgTDloLzvnPVE-AUMRlpjcPH_mBsOgjS-_Xg091jEkLVsscKgUQDj6SvRV6xrMcrHAri8KSsaP4xR8m"
-                 class="rounded-circle profile-img">
+  <i class="fa-solid fa-cart-shopping"></i>
+
+  <span id="cartCount">0</span>
+</div>
+           
         </div>
     </div>
 </nav>
@@ -336,6 +351,7 @@ let showfreka = function(){
  pasta.onclick = function(){
     showpasta();
 }
+
 let pizza = document.querySelector(".pizza");
 pizza.onclick = function(){
     showpizza();
@@ -343,7 +359,10 @@ pizza.onclick = function(){
     // صورة الهيرو
     let heroBox = document.getElementById("heroBox");
     heroBox.style.backgroundImage = "url('restaurants/sandwichposter.jpg')";
-   
+    let back = document.querySelector(".back");
+   back.onclick = function(){
+    window.location.href = "index.html";
+   }
     let row = document.getElementById("row");
 
     for (let i = 0; i < Frekainfo.length; i++) {
@@ -364,7 +383,7 @@ pizza.onclick = function(){
                         <span class="fw-bold text-dark">${Frekainfo[i].price}</span>
                     </p>
                        <div class="d-flex gap-2">
-                <button class="btn btn-primary w-100">Add To Cart</button>
+                <button class="btn btn-primary w-100" onclick="addToCart('Pizza', 120)">Add To Cart</button>
                 <button class="btn Donate btn-success">Donate</button>
             </div>
                    
@@ -426,10 +445,15 @@ let showpizza = function(){
                 <li class="nav-item"><a class="nav-link">About Us</a></li>
             </ul>
 
-            <button class="btn btn-primary rounded-pill me-3">Impact Stats</button>
+            <button class="btn btn-primary rounded-pill me-3 back">Back To</button>
+           <div onclick="showCart()" 
+     class="cart-icon">
 
-            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7tSnXLI3Ug-V_QKTbA2V4ZoYl34ZZGx_aCDkiwuEF-jsN6fzfHvb85ittGJ_5FOdW6plMjJ5cxM2--YhoafEr8C33jkv3Sx9JQNMl0YQyK4ThOvZjxAw57a_9ESZWhWJdUwlrwlIX818BTCEIf2vUt-c-k6dvLhZSkbm0p0V6yHo1NGkxvS6aFG1jYBxLipgTDloLzvnPVE-AUMRlpjcPH_mBsOgjS-_Xg091jEkLVsscKgUQDj6SvRV6xrMcrHAri8KSsaP4xR8m"
-                 class="rounded-circle profile-img">
+  <i class="fa-solid fa-cart-shopping"></i>
+
+  <span id="cartCount">0</span>
+</div>
+           
         </div>
     </div>
 </nav>
@@ -444,7 +468,7 @@ let showpizza = function(){
              id="heroBox">
 
             <h1 style="font-size:60px; font-weight:800; line-height:1.2;">
-    Pasta Cup
+   Pizza Hut
 </h1>
 
 <div class="mb-3" style="font-size:22px;">
@@ -550,7 +574,10 @@ let showpizza = function(){
     // صورة الهيرو
     let heroBox = document.getElementById("heroBox");
     heroBox.style.backgroundImage = "url('restaurants/pizzaposter.jpg')";
-   
+   let back = document.querySelector(".back");
+   back.onclick = function(){
+    window.location.href = "index.html";
+   }
     let row = document.getElementById("row");
 
     for (let i = 0; i < pizzainfo.length; i++) {
@@ -571,7 +598,7 @@ let showpizza = function(){
                         <span class="fw-bold text-dark">${pizzainfo[i].price}</span>
                     </p>
                        <div class="d-flex gap-2">
-                <button class="btn btn-primary w-100">Add To Cart</button>
+                <button class="btn btn-primary w-100" onclick="addToCart('Pizza', 120)">Add To Cart</button>
                 <button class="btn Donate btn-success">Donate</button>
             </div>
                    
@@ -792,6 +819,11 @@ function showLogin() {
     </div>
   </div>
   `;
+  let loginBtn = document.getElementById("loginBtn");
+  loginBtn.onclick = function(){
+    window.alert("Login Success");
+    window.location.href = "index.html";
+  }
 }
 
 
@@ -806,7 +838,7 @@ function showRegister() {
       <input placeholder="Email" style="width:100%;margin:10px 0;padding:10px;">
       <input type="password" placeholder="Password" style="width:100%;margin:10px 0;padding:10px;">
 
-      <button style="width:100%;padding:10px; background-color: #28688bda;color:white;">Register</button>
+      <button id="Register" style="width:100%;padding:10px; background-color: #28688bda;color:white;">Register</button>
 
       <p>Already have account?
         <span id="backLogin" style="color:#28688bda;cursor:pointer;font-size:20px;">Login</span>
@@ -814,4 +846,67 @@ function showRegister() {
     </div>
   </div>
   `;
+  let Register = document.getElementById("Register");
+  Register.onclick = function(){
+    window.alert("Register Success");
+    window.location.href = "index.html";
+  }
+}
+
+let cart = [];
+
+// add product
+function addToCart(name, price) {
+  cart.push({ name, price: Number(price) });
+  updateCartCount();
+  alert("Added to cart ✅");
+}
+
+// update counter
+function updateCartCount() {
+  let el = document.getElementById("cartCount");
+  if (el) el.innerText = cart.length;
+}
+
+// show cart page
+function showCart() {
+
+  let total = 0;
+  let html = "";
+
+  if (cart.length === 0) {
+    html = "<h2>Cart is empty 🛒</h2>";
+  } else {
+    for (let i = 0; i < cart.length; i++) {
+      total += cart[i].price;
+
+      html += `
+        <div style="border:1px solid #ccc;margin:10px;padding:10px;">
+          <h3>${cart[i].name}</h3>
+          <p>${cart[i].price} EGP</p>
+          <button onclick="removeItem(${i})">Remove</button>
+        </div>
+      `;
+    }
+  }
+
+  document.body.innerHTML = `
+    <nav style="background:#28688bda;color:white;padding:15px;">
+      <button onclick="location.reload()">⬅ Back</button>
+      <span style="margin-left:20px;">🛒 Cart</span>
+    </nav>
+
+    <div style="text-align:center;padding:20px;">
+      ${html}
+      <h2>Total: ${total} EGP</h2>
+    </div>
+  `;
+
+  updateCartCount();
+}
+
+// remove item
+function removeItem(index) {
+  cart.splice(index, 1);
+  showCart();
 }

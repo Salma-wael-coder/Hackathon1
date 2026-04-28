@@ -151,3 +151,32 @@ body {
   background: white;
   box-shadow: 0 10px 30px rgba(0,0,0,0.08);
 }
+.cart-icon{
+  position: relative;
+  cursor: pointer;
+  font-size: 22px;
+  color: #0c0c0cda;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: 0.3s;
+}
+
+.cart-icon:hover{
+  transform: scale(1.1);
+  color: #dbdbdb;
+}
+
+#cartCount{
+  background: #ff4d4d;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 3px 7px;
+  border-radius: 50%;
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  min-width: 18px;
+  text-align: center;
+}
